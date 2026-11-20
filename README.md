@@ -1,0 +1,1 @@
+# sistema-de-loja-trabalho-de-racioc-nio-l-gico-agor-timico
